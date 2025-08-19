@@ -14,13 +14,13 @@
         }
         
         .gradient-bg {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #dc2626 0%, #f59e0b 100%);
         }
         
         .counter {
             font-size: 2.5rem;
             font-weight: 700;
-            color: #2563eb;
+            color: #dc2626;
         }
         
         .hover-scale {
@@ -64,17 +64,17 @@
         
         .service-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            box-shadow: 0 15px 35px rgba(220, 38, 38, 0.15);
         }
         
         .package-card {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #dc2626 0%, #f59e0b 100%);
             color: white;
             border-radius: 20px;
             padding: 50px;
             text-align: center;
             margin: 40px 0;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            box-shadow: 0 15px 35px rgba(220, 38, 38, 0.3);
         }
         
         .testimonial-card {
@@ -88,7 +88,7 @@
         
         .testimonial-card:hover {
             transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            box-shadow: 0 10px 25px rgba(220, 38, 38, 0.15);
         }
         
         .stat-card {
@@ -103,11 +103,11 @@
         
         .stat-card:hover {
             transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            box-shadow: 0 10px 25px rgba(220, 38, 38, 0.15);
         }
         
         .btn-primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #dc2626 0%, #f59e0b 100%);
             color: white;
             padding: 12px 30px;
             border-radius: 25px;
@@ -119,14 +119,14 @@
         
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 25px rgba(220, 38, 38, 0.3);
             color: white;
         }
         
         .section-title {
             font-size: 3rem;
             font-weight: 700;
-            color: #1e40af;
+            color: #dc2626;
             margin-bottom: 1rem;
             text-align: center;
         }
@@ -139,7 +139,7 @@
         }
         
         .hero-section {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #dc2626 0%, #f59e0b 100%);
             color: white;
             padding: 80px 0;
             text-align: center;
@@ -169,8 +169,8 @@
         
         .form-input:focus {
             outline: none;
-            border-color: #2563eb;
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+            border-color: #dc2626;
+            box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
         }
         
         .form-input select {
@@ -273,6 +273,31 @@
             margin: 20px;
             box-shadow: 0 20px 40px rgba(0,0,0,0.2);
         }
+
+        /* Couleurs spécifiques rouge/jaune */
+        .bg-red-yellow-50 {
+            background: linear-gradient(135deg, #fef2f2 0%, #fffbeb 100%);
+        }
+        
+        .text-red-primary {
+            color: #dc2626;
+        }
+        
+        .text-yellow-primary {
+            color: #f59e0b;
+        }
+        
+        .bg-red-100 {
+            background-color: #fee2e2;
+        }
+        
+        .red-yellow-icon {
+            color: #dc2626;
+        }
+        
+        .red-yellow-hover:hover {
+            color: #f59e0b;
+        }
     </style>
 </head>
 <body class="bg-gray-50">
@@ -290,10 +315,10 @@
                     </div>
                 </div>
                 <nav class="hidden md:flex space-x-8">
-                    <a href="#audience" class="text-gray-600 hover:text-blue-600">Audience</a>
-                    <a href="#services" class="text-gray-600 hover:text-blue-600">Services</a>
-                    <a href="#temoignages" class="text-gray-600 hover:text-blue-600">Témoignages</a>
-                    <a href="#contact" class="text-gray-600 hover:text-blue-600">Contact</a>
+                    <a href="#audience" class="text-gray-600 hover:text-red-600 red-yellow-hover">Audience</a>
+                    <a href="#services" class="text-gray-600 hover:text-red-600 red-yellow-hover">Services</a>
+                    <a href="#temoignages" class="text-gray-600 hover:text-red-600 red-yellow-hover">Témoignages</a>
+                    <a href="#contact" class="text-gray-600 hover:text-red-600 red-yellow-hover">Contact</a>
                 </nav>
             </div>
         </div>
@@ -353,7 +378,7 @@
                 
                 <div class="stat-card">
                     <div class="mb-4">
-                        <i class="fas fa-globe text-4xl text-blue-500"></i>
+                        <i class="fas fa-globe text-4xl red-yellow-icon"></i>
                     </div>
                     <div class="counter" data-target="16200">0</div>
                     <p class="text-gray-600 mt-2">Visites mensuelles moyennes site web</p>
@@ -393,20 +418,20 @@
             <p class="section-subtitle">Domination totale des recherches gastronomiques de luxe avec une autorité SEO exceptionnelle</p>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-blue-50 p-8 rounded-lg text-center">
-                    <div class="text-4xl font-bold text-blue-600 mb-2">#1</div>
+                <div class="bg-red-yellow-50 p-8 rounded-lg text-center">
+                    <div class="text-4xl font-bold text-red-primary mb-2">#1</div>
                     <h3 class="text-lg font-semibold mb-2">"magazine restaurants"</h3>
                     <p class="text-gray-600">593 000 000 résultats</p>
                 </div>
                 
-                <div class="bg-blue-50 p-8 rounded-lg text-center">
-                    <div class="text-4xl font-bold text-blue-600 mb-2">#1</div>
+                <div class="bg-red-yellow-50 p-8 rounded-lg text-center">
+                    <div class="text-4xl font-bold text-red-primary mb-2">#1</div>
                     <h3 class="text-lg font-semibold mb-2">"magazine gastronomie de luxe"</h3>
                     <p class="text-gray-600">4 580 000 résultats</p>
                 </div>
                 
-                <div class="bg-blue-50 p-8 rounded-lg text-center">
-                    <div class="text-4xl font-bold text-blue-600 mb-2">#2</div>
+                <div class="bg-red-yellow-50 p-8 rounded-lg text-center">
+                    <div class="text-4xl font-bold text-red-primary mb-2">#2</div>
                     <h3 class="text-lg font-semibold mb-2">"actualité restaurants gastronomiques"</h3>
                     <p class="text-gray-600">17 200 000 résultats</p>
                 </div>
@@ -440,7 +465,7 @@
                         <i class="fab fa-instagram service-icon text-pink-500"></i>
                         <h3 class="text-2xl font-bold mb-4">Post Instagram</h3>
                         <p class="text-gray-600 mb-6 large-text">Publication dédiée à votre restaurant avec photos gastronomiques professionnelles haute qualité, storytelling captivant et hashtags optimisés pour toucher notre audience qualifiée.</p>
-                        <div class="text-3xl font-bold text-blue-600">500€</div>
+                        <div class="text-3xl font-bold text-red-primary">500€</div>
                     </div>
                 </div>
                 
@@ -449,16 +474,16 @@
                         <i class="fab fa-tiktok service-icon text-black"></i>
                         <h3 class="text-2xl font-bold mb-4">Vidéo TikTok</h3>
                         <p class="text-gray-600 mb-6 large-text">Contenu vidéo viral créatif mettant en avant les aspects uniques de votre restaurant, avec montage professionnel et optimisation pour l'algorithme TikTok.</p>
-                        <div class="text-3xl font-bold text-blue-600">750€</div>
+                        <div class="text-3xl font-bold text-red-primary">750€</div>
                     </div>
                 </div>
                 
                 <div class="service-card hover-scale">
                     <div class="text-center">
-                        <i class="fas fa-newspaper service-icon text-blue-500"></i>
+                        <i class="fas fa-newspaper service-icon red-yellow-icon"></i>
                         <h3 class="text-2xl font-bold mb-4">Article sur notre site</h3>
                         <p class="text-gray-600 mb-6 large-text">Critique gastronomique détaillée et professionnelle de votre établissement, SEO optimisée, avec photos exclusives et analyse approfondie de l'expérience culinaire.</p>
-                        <div class="text-3xl font-bold text-blue-600">500€</div>
+                        <div class="text-3xl font-bold text-red-primary">500€</div>
                     </div>
                 </div>
             </div>
@@ -521,25 +546,25 @@
                 </div>
                 
                 <div class="space-y-6">
-                    <div class="bg-blue-50 p-6 rounded-lg">
+                    <div class="bg-red-yellow-50 p-6 rounded-lg">
                         <h3 class="font-bold text-xl mb-2">Top Ads (Mobile + Desktop)</h3>
                         <p class="text-gray-600 mb-2">Format : 970 x 90 pixels - Position premium</p>
                         <p class="text-gray-600 mb-4 large-text">Emplacement le plus visible, en haut de page, garantissant une exposition maximale à tous nos visiteurs gastronomes.</p>
-                        <div class="text-3xl font-bold text-blue-600">200€/mois</div>
+                        <div class="text-3xl font-bold text-red-primary">200€/mois</div>
                     </div>
                     
-                    <div class="bg-blue-50 p-6 rounded-lg">
+                    <div class="bg-red-yellow-50 p-6 rounded-lg">
                         <h3 class="font-bold text-xl mb-2">Mid Ads (Mobile + Desktop)</h3>
                         <p class="text-gray-600 mb-2">Format : 970 x 90 pixels - Position intermédiaire</p>
                         <p class="text-gray-600 mb-4 large-text">Intégration native au milieu du contenu, idéale pour capter l'attention pendant la lecture d'articles culinaires.</p>
-                        <div class="text-3xl font-bold text-blue-600">100€/mois</div>
+                        <div class="text-3xl font-bold text-red-primary">100€/mois</div>
                     </div>
                     
-                    <div class="bg-blue-50 p-6 rounded-lg">
+                    <div class="bg-red-yellow-50 p-6 rounded-lg">
                         <h3 class="font-bold text-xl mb-2">Side Ads (Desktop)</h3>
                         <p class="text-gray-600 mb-2">Format : carré - Barre latérale</p>
                         <p class="text-gray-600 mb-4 large-text">Présence constante en sidebar, parfaite pour le branding et la reconnaissance de marque auprès des gourmets.</p>
-                        <div class="text-3xl font-bold text-blue-600">50€/mois</div>
+                        <div class="text-3xl font-bold text-red-primary">50€/mois</div>
                     </div>
                 </div>
             </div>
@@ -565,7 +590,7 @@
                         <i class="fas fa-star"></i>
                     </div>
                     <p class="text-sm text-gray-600 mb-3 large-text">Collaboration complète avec excellent retour sur investissement.</p>
-                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-blue-600 hover:underline">Voir la vidéo TikTok</a>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-red-primary hover:underline">Voir la vidéo TikTok</a>
                 </div>
                 
                 <div class="testimonial-card hover-scale">
@@ -580,7 +605,7 @@
                         <i class="fas fa-star"></i>
                     </div>
                     <p class="text-sm text-gray-600 mb-3 large-text">Partenariat stratégique avec forte visibilité digitale.</p>
-                    <a href="https://larevuedesrestaurants.com" target="_blank" class="text-blue-600 hover:underline">Lire l'article</a>
+                    <a href="https://larevuedesrestaurants.com" target="_blank" class="text-red-primary hover:underline">Lire l'article</a>
                 </div>
                 
                 <div class="testimonial-card hover-scale">
@@ -595,7 +620,7 @@
                         <i class="fas fa-star"></i>
                     </div>
                     <p class="text-sm text-gray-600 mb-3 large-text">Collaboration fructueuse avec impact mesurable.</p>
-                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-blue-600 hover:underline">Voir la vidéo TikTok</a>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-red-primary hover:underline">Voir la vidéo TikTok</a>
                 </div>
                 
                 <div class="testimonial-card hover-scale">
@@ -611,7 +636,7 @@
                     </div>
                     <p class="text-sm text-green-600 mb-2 font-semibold">Plus de 170K vues sur TikTok</p>
                     <p class="text-sm text-gray-600 mb-3 large-text">Succès viral international avec retombées exceptionnelles.</p>
-                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-blue-600 hover:underline">Voir la vidéo TikTok</a>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-red-primary hover:underline">Voir la vidéo TikTok</a>
                 </div>
             </div>
         </div>
@@ -625,24 +650,24 @@
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div class="text-center">
-                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-chart-line text-blue-600 text-3xl"></i>
+                    <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line red-yellow-icon text-3xl"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Notoriété instantanée</h3>
                     <p class="text-gray-600 large-text">Exposition immédiate auprès de plus de 200 000 passionnés de gastronomie de luxe, garantissant une visibilité premium pour votre établissement culinaire.</p>
                 </div>
                 
                 <div class="text-center">
-                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-users text-blue-600 text-3xl"></i>
+                    <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users red-yellow-icon text-3xl"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Audience ultra-ciblée</h3>
                     <p class="text-gray-600 large-text">Communauté ultra-qualifiée de gourmets, décideurs et influenceurs culinaires, avec un pouvoir d'achat élevé et une forte propension à dîner dans des établissements de qualité.</p>
                 </div>
                 
                 <div class="text-center">
-                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-medal text-blue-600 text-3xl"></i>
+                    <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-medal red-yellow-icon text-3xl"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Expertise reconnue</h3>
                     <p class="text-gray-600 large-text">12 ans d'expérience et une réputation incontestable dans le secteur gastronomique, garantissant une crédibilité et une légitimité immédiate à votre partenariat.</p>
@@ -659,19 +684,19 @@
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div class="text-center">
-                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">1</div>
+                    <div class="bg-gradient-to-r from-red-600 to-yellow-500 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">1</div>
                     <h3 class="font-bold text-xl mb-4">Premier échange stratégique</h3>
                     <p class="text-gray-600 large-text">Nous discutons en détail de vos besoins, objectifs et budget pour définir la stratégie optimale et personnalisée pour votre établissement culinaire.</p>
                 </div>
                 
                 <div class="text-center">
-                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">2</div>
+                    <div class="bg-gradient-to-r from-red-600 to-yellow-500 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">2</div>
                     <h3 class="font-bold text-xl mb-4">Création du plan média</h3>
                     <p class="text-gray-600 large-text">Élaboration et validation du plan de communication personnalisé, avec timeline détaillée et livrables précis adaptés à vos objectifs gastronomiques.</p>
                 </div>
                 
                 <div class="text-center">
-                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">3</div>
+                    <div class="bg-gradient-to-r from-red-600 to-yellow-500 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">3</div>
                     <h3 class="font-bold text-xl mb-4">Livraison & suivi</h3>
                     <p class="text-gray-600 large-text">Création du contenu premium gastronomique, publication coordonnée sur nos plateformes et analyse détaillée des retombées avec rapport complet.</p>
                 </div>
@@ -690,17 +715,17 @@
                 <h3 class="text-2xl font-bold mb-8 text-center">Informations de contact</h3>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
                     <div class="flex flex-col items-center">
-                        <i class="fas fa-envelope text-blue-600 mb-4 text-3xl"></i>
+                        <i class="fas fa-envelope red-yellow-icon mb-4 text-3xl"></i>
                         <p class="font-semibold text-lg">Email professionnel</p>
                         <p class="text-gray-600">larevuedesrestaurants@gmail.com</p>
                     </div>
                     <div class="flex flex-col items-center">
-                        <i class="fas fa-globe text-blue-600 mb-4 text-3xl"></i>
+                        <i class="fas fa-globe red-yellow-icon mb-4 text-3xl"></i>
                         <p class="font-semibold text-lg">Site web</p>
-                        <a href="https://larevuedesrestaurants.com" target="_blank" class="text-blue-600 hover:underline">larevuedesrestaurants.com</a>
+                        <a href="https://larevuedesrestaurants.com" target="_blank" class="text-red-primary hover:underline">larevuedesrestaurants.com</a>
                     </div>
                     <div class="flex flex-col items-center">
-                        <i class="fas fa-map-marker-alt text-blue-600 mb-4 text-3xl"></i>
+                        <i class="fas fa-map-marker-alt red-yellow-icon mb-4 text-3xl"></i>
                         <p class="font-semibold text-lg">Localisation</p>
                         <p class="text-gray-600">Paris, France</p>
                     </div>
