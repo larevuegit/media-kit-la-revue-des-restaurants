@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Kit 2025 - La Revue des Restaurants</title>
+    <meta name="description" content="Premier média gastronomique de luxe en France - Media Kit 2025">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .counter {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #2563eb;
+        }
+        
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        
+        .social-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .instagram-bg { background: linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%); }
+        .tiktok-bg { background: #000000; }
+        .linkedin-bg { background: #0077b5; }
+        .x-bg { background: #000000; }
+        
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        
+        .package-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 20px;
+            padding: 50px;
+            text-align: center;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .stat-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            color: white;
+        }
+        
+        .section-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #1e40af;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            color: #6b7280;
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 1.3rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .footer {
+            background: #f8fafc;
+            padding: 60px 0;
+        }
+        
+        .ad-example {
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            background: white;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid #d1d5db;
+            border-radius: 12px;
+            font-size: 18px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        
+        .form-input select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+        }
+        
+        .logo-header {
+            height: 60px;
+            width: auto;
+        }
+        
+        .network-icon {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+        
+        .service-icon {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 20px;
+            font-size: 80px !important;
+        }
+        
+        .x-logo {
+            width: 24px;
+            height: 24px;
+            filter: invert(1);
+        }
+        
+        .large-text {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .form-label {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .form-group {
+            margin-bottom: 30px;
+        }
+        
+        .contact-section {
+            padding: 100px 0;
+        }
+        
+        .package-details {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+        
+        .package-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .package-item i {
+            margin-right: 15px;
+            width: 20px;
+        }
+
+        /* Style pour la popup de confirmation */
+        .success-popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        
+        .success-content {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            margin: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <a href="https://larevuedesrestaurants.com" target="_blank">
+                        <img src="https://larevuedesrestaurants.com/wp-content/uploads/2024/11/lrdr-la-revuedesrestaurants.png" alt="La Revue des Restaurants" class="logo-header">
+                    </a>
+                    <div class="ml-4">
+                        <h1 class="text-2xl font-bold text-gray-900">La Revue des Restaurants</h1>
+                        <p class="text-gray-600">Premier Média Gastronomique de Luxe</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#audience" class="text-gray-600 hover:text-blue-600">Audience</a>
+                    <a href="#services" class="text-gray-600 hover:text-blue-600">Services</a>
+                    <a href="#temoignages" class="text-gray-600 hover:text-blue-600">Témoignages</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-bold mb-6">Premier média sur la gastronomie de luxe en France</h2>
+            <p class="text-xl mb-8 opacity-90 large-text">Depuis 2012, nous sommes la référence incontournable pour les amateurs de gastronomie fine avec plus de 200 000 followers qualifiés sur nos plateformes. Notre expertise reconnue et notre audience engagée font de nous le partenaire idéal pour valoriser votre établissement culinaire.</p>
+            <a href="#contact" class="btn-primary text-lg px-8 py-4">Collaborer avec nous</a>
+        </div>
+    </section>
+
+    <!-- Audience Section -->
+    <section id="audience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Notre Audience en Chiffres</h2>
+            <p class="section-subtitle">Une communauté passionnée et ultra-qualifiée d'amateurs de gastronomie de luxe</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8">
+                <div class="stat-card">
+                    <div class="mb-4">
+                        <i class="fab fa-instagram text-4xl text-pink-500"></i>
+                    </div>
+                    <div class="counter" data-target="68600">0</div>
+                    <p class="text-gray-600 mt-2">Followers Instagram</p>
+                    <a href="https://www.instagram.com/larevuedesrestaurants" target="_blank" class="btn-primary mt-3 text-sm">Visiter</a>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="mb-4">
+                        <i class="fab fa-tiktok text-4xl text-black"></i>
+                    </div>
+                    <div class="counter" data-target="123800">0</div>
+                    <p class="text-gray-600 mt-2">Followers TikTok</p>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="btn-primary mt-3 text-sm">Visiter</a>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="mb-4">
+                        <i class="fab fa-linkedin text-4xl text-blue-600"></i>
+                    </div>
+                    <div class="counter" data-target="8700">0</div>
+                    <p class="text-gray-600 mt-2">Abonnés LinkedIn</p>
+                    <a href="https://www.linkedin.com/in/la-revue-des-restaurants" target="_blank" class="btn-primary mt-3 text-sm">Visiter</a>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="mb-4">
+                        <img src="https://logos-world.net/wp-content/uploads/2023/08/X-Logo.png" alt="X Logo" class="network-icon mx-auto">
+                    </div>
+                    <div class="counter" data-target="8300">0</div>
+                    <p class="text-gray-600 mt-2">Followers X</p>
+                    <a href="https://x.com/LaRevueRestaurants" target="_blank" class="btn-primary mt-3 text-sm">Visiter</a>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="mb-4">
+                        <i class="fas fa-globe text-4xl text-blue-500"></i>
+                    </div>
+                    <div class="counter" data-target="16200">0</div>
+                    <p class="text-gray-600 mt-2">Visites mensuelles moyennes site web</p>
+                    <a href="https://larevuedesrestaurants.com" target="_blank" class="btn-primary mt-3 text-sm">Visiter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réseaux Sociaux -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="section-title">Retrouvez-nous sur tous nos réseaux</h2>
+            <p class="section-subtitle">Une présence forte et authentique sur toutes les plateformes digitales</p>
+            
+            <div class="flex justify-center space-x-8">
+                <a href="https://www.instagram.com/larevuedesrestaurants" target="_blank" class="social-icon instagram-bg hover-scale">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="social-icon tiktok-bg hover-scale">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/la-revue-des-restaurants" target="_blank" class="social-icon linkedin-bg hover-scale">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://x.com/LaRevueRestaurants" target="_blank" class="social-icon x-bg hover-scale">
+                    <img src="https://logos-world.net/wp-content/uploads/2023/08/X-Logo.png" alt="X" class="x-logo">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">N°1 sur Google</h2>
+            <p class="section-subtitle">Domination totale des recherches gastronomiques de luxe avec une autorité SEO exceptionnelle</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-blue-50 p-8 rounded-lg text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">#1</div>
+                    <h3 class="text-lg font-semibold mb-2">"magazine restaurants"</h3>
+                    <p class="text-gray-600">593 000 000 résultats</p>
+                </div>
+                
+                <div class="bg-blue-50 p-8 rounded-lg text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">#1</div>
+                    <h3 class="text-lg font-semibold mb-2">"magazine gastronomie de luxe"</h3>
+                    <p class="text-gray-600">4 580 000 résultats</p>
+                </div>
+                
+                <div class="bg-blue-50 p-8 rounded-lg text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">#2</div>
+                    <h3 class="text-lg font-semibold mb-2">"actualité restaurants gastronomiques"</h3>
+                    <p class="text-gray-600">17 200 000 résultats</p>
+                </div>
+            </div>
+            
+            <div class="mt-10 bg-gray-50 p-8 rounded-lg">
+                <h3 class="text-2xl font-bold mb-4 text-center">Ce que cela signifie pour vous</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold mb-2 text-lg">Visibilité maximale</h4>
+                        <p class="text-gray-600 large-text">Votre restaurant bénéficie de notre autorité SEO exceptionnelle sur des millions de recherches mensuelles. Chaque mention de votre établissement profite de notre référencement naturel premium.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2 text-lg">Crédibilité renforcée</h4>
+                        <p class="text-gray-600 large-text">Être associé au leader du secteur renforce immédiatement la réputation de votre établissement et booste vos réservations à court, moyen et long terme grâce à notre expertise reconnue.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Nos Services</h2>
+            <p class="section-subtitle">Une gamme complète de solutions sur mesure pour maximiser votre visibilité</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="service-card hover-scale">
+                    <div class="text-center">
+                        <i class="fab fa-instagram service-icon text-pink-500"></i>
+                        <h3 class="text-2xl font-bold mb-4">Post Instagram</h3>
+                        <p class="text-gray-600 mb-6 large-text">Publication dédiée à votre restaurant avec photos gastronomiques professionnelles haute qualité, storytelling captivant et hashtags optimisés pour toucher notre audience qualifiée.</p>
+                        <div class="text-3xl font-bold text-blue-600">500€</div>
+                    </div>
+                </div>
+                
+                <div class="service-card hover-scale">
+                    <div class="text-center">
+                        <i class="fab fa-tiktok service-icon text-black"></i>
+                        <h3 class="text-2xl font-bold mb-4">Vidéo TikTok</h3>
+                        <p class="text-gray-600 mb-6 large-text">Contenu vidéo viral créatif mettant en avant les aspects uniques de votre restaurant, avec montage professionnel et optimisation pour l'algorithme TikTok.</p>
+                        <div class="text-3xl font-bold text-blue-600">750€</div>
+                    </div>
+                </div>
+                
+                <div class="service-card hover-scale">
+                    <div class="text-center">
+                        <i class="fas fa-newspaper service-icon text-blue-500"></i>
+                        <h3 class="text-2xl font-bold mb-4">Article sur notre site</h3>
+                        <p class="text-gray-600 mb-6 large-text">Critique gastronomique détaillée et professionnelle de votre établissement, SEO optimisée, avec photos exclusives et analyse approfondie de l'expérience culinaire.</p>
+                        <div class="text-3xl font-bold text-blue-600">500€</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="package-card hover-scale">
+                <i class="fas fa-star text-5xl mb-6"></i>
+                <h3 class="text-3xl font-bold mb-6">Package Complet Premium</h3>
+                <p class="text-xl mb-6">La solution tout-en-un pour une visibilité maximale sur tous nos canaux</p>
+                
+                <div class="package-details">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                        <div>
+                            <div class="package-item">
+                                <i class="fas fa-newspaper"></i>
+                                <span>Article complet sur notre site web</span>
+                            </div>
+                            <div class="package-item">
+                                <i class="fab fa-instagram"></i>
+                                <span>Post Instagram avec stories</span>
+                            </div>
+                            <div class="package-item">
+                                <i class="fab fa-tiktok"></i>
+                                <span>Vidéo TikTok professionnelle</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="package-item">
+                                <i class="fab fa-linkedin"></i>
+                                <span>Publication LinkedIn B2B</span>
+                            </div>
+                            <div class="package-item">
+                                <i class="fab fa-twitter"></i>
+                                <span>Posts sur X (Twitter)</span>
+                            </div>
+                            <div class="package-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Rapport de performance détaillé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-5xl font-bold mt-8">1 000€</div>
+                <p class="text-lg mt-4 opacity-90">Économisez 43% par rapport aux services individuels</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campagnes Publicitaires -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Campagnes Publicitaires</h2>
+            <p class="section-subtitle">Sponsorisez directement sur notre site web avec des emplacements premium</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="ad-example">
+                    <h3 class="text-xl font-semibold mb-4">Exemple : Bannière publicitaire</h3>
+                    <img src="https://i.ibb.co/qMgzmyR2/Capture-d-e-cran-2025-07-18-a-15-24-32.png" alt="Exemple bannière publicitaire" class="w-full rounded-lg">
+                    <p class="text-gray-600 mt-4 large-text">Bannière intégrée de manière native dans notre contenu, garantissant une visibilité optimale auprès de nos 16 200 visiteurs mensuels passionnés de gastronomie.</p>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="font-bold text-xl mb-2">Top Ads (Mobile + Desktop)</h3>
+                        <p class="text-gray-600 mb-2">Format : 970 x 90 pixels - Position premium</p>
+                        <p class="text-gray-600 mb-4 large-text">Emplacement le plus visible, en haut de page, garantissant une exposition maximale à tous nos visiteurs gastronomes.</p>
+                        <div class="text-3xl font-bold text-blue-600">200€/mois</div>
+                    </div>
+                    
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="font-bold text-xl mb-2">Mid Ads (Mobile + Desktop)</h3>
+                        <p class="text-gray-600 mb-2">Format : 970 x 90 pixels - Position intermédiaire</p>
+                        <p class="text-gray-600 mb-4 large-text">Intégration native au milieu du contenu, idéale pour capter l'attention pendant la lecture d'articles culinaires.</p>
+                        <div class="text-3xl font-bold text-blue-600">100€/mois</div>
+                    </div>
+                    
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="font-bold text-xl mb-2">Side Ads (Desktop)</h3>
+                        <p class="text-gray-600 mb-2">Format : carré - Barre latérale</p>
+                        <p class="text-gray-600 mb-4 large-text">Présence constante en sidebar, parfaite pour le branding et la reconnaissance de marque auprès des gourmets.</p>
+                        <div class="text-3xl font-bold text-blue-600">50€/mois</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section id="temoignages" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Ils nous font confiance</h2>
+            <p class="section-subtitle">Nos partenaires prestigieux qui ont bénéficié de notre expertise gastronomique</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="testimonial-card hover-scale">
+                    <img src="https://corporate.wyndhamhotels.com/wp-content/uploads/2024/06/Dolce-Versailles-Exterior-scaled.jpg" alt="Restaurant gastronomique" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="font-bold text-lg mb-2">Restaurant Le Gourmet</h3>
+                    <p class="text-gray-600 mb-2">Paris - Cuisine française</p>
+                    <div class="flex text-yellow-400 mb-3">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3 large-text">Collaboration complète avec excellent retour sur investissement.</p>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-blue-600 hover:underline">Voir la vidéo TikTok</a>
+                </div>
+                
+                <div class="testimonial-card hover-scale">
+                    <img src="https://rhombus-europe.com/wp-content/uploads/2022/11/exterior-view.jpg" alt="Brasserie chic" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="font-bold text-lg mb-2">Brasserie Le Moderne</h3>
+                    <p class="text-gray-600 mb-2">Lyon - Brasserie contemporaine</p>
+                    <div class="flex text-yellow-400 mb-3">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3 large-text">Partenariat stratégique avec forte visibilité digitale.</p>
+                    <a href="https://larevuedesrestaurants.com" target="_blank" class="text-blue-600 hover:underline">Lire l'article</a>
+                </div>
+                
+                <div class="testimonial-card hover-scale">
+                    <img src="https://z.cdrst.com/foto/hotel-sf/1230aeed/granderesp/foto-hotel-1230a443.jpg" alt="Restaurant étoilé" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="font-bold text-lg mb-2">Restaurant L'Excellence</h3>
+                    <p class="text-gray-600 mb-2">Nice - Restaurant étoilé</p>
+                    <div class="flex text-yellow-400 mb-3">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3 large-text">Collaboration fructueuse avec impact mesurable.</p>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-blue-600 hover:underline">Voir la vidéo TikTok</a>
+                </div>
+                
+                <div class="testimonial-card hover-scale">
+                    <img src="https://www.hotels-insolites.com/photo/61/grandes/01.jpg" alt="Bistrot authentique" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <h3 class="font-bold text-lg mb-2">Bistrot Authentique</h3>
+                    <p class="text-gray-600 mb-2">Bordeaux - Cuisine traditionnelle</p>
+                    <div class="flex text-yellow-400 mb-3">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-sm text-green-600 mb-2 font-semibold">Plus de 170K vues sur TikTok</p>
+                    <p class="text-sm text-gray-600 mb-3 large-text">Succès viral international avec retombées exceptionnelles.</p>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="text-blue-600 hover:underline">Voir la vidéo TikTok</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI & Avantages -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">ROI & Avantages pour nos Partenaires</h2>
+            <p class="section-subtitle">Des résultats mesurables et une visibilité exceptionnelle avec un retour sur investissement prouvé</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-chart-line text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4">Notoriété instantanée</h3>
+                    <p class="text-gray-600 large-text">Exposition immédiate auprès de plus de 200 000 passionnés de gastronomie de luxe, garantissant une visibilité premium pour votre établissement culinaire.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4">Audience ultra-ciblée</h3>
+                    <p class="text-gray-600 large-text">Communauté ultra-qualifiée de gourmets, décideurs et influenceurs culinaires, avec un pouvoir d'achat élevé et une forte propension à dîner dans des établissements de qualité.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-medal text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4">Expertise reconnue</h3>
+                    <p class="text-gray-600 large-text">12 ans d'expérience et une réputation incontestable dans le secteur gastronomique, garantissant une crédibilité et une légitimité immédiate à votre partenariat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processus -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Votre Collaboration en 3 Étapes</h2>
+            <p class="section-subtitle">Un processus simple, transparent et efficace pour une collaboration réussie</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">1</div>
+                    <h3 class="font-bold text-xl mb-4">Premier échange stratégique</h3>
+                    <p class="text-gray-600 large-text">Nous discutons en détail de vos besoins, objectifs et budget pour définir la stratégie optimale et personnalisée pour votre établissement culinaire.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">2</div>
+                    <h3 class="font-bold text-xl mb-4">Création du plan média</h3>
+                    <p class="text-gray-600 large-text">Élaboration et validation du plan de communication personnalisé, avec timeline détaillée et livrables précis adaptés à vos objectifs gastronomiques.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">3</div>
+                    <h3 class="font-bold text-xl mb-4">Livraison & suivi</h3>
+                    <p class="text-gray-600 large-text">Création du contenu premium gastronomique, publication coordonnée sur nos plateformes et analyse détaillée des retombées avec rapport complet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Contactez-nous</h2>
+            <p class="section-subtitle">Prêt à collaborer ? Parlons de votre projet et créons ensemble votre stratégie de visibilité culinaire</p>
+            
+            <!-- Informations de contact en haut -->
+            <div class="bg-gray-50 rounded-lg p-8 mb-12">
+                <h3 class="text-2xl font-bold mb-8 text-center">Informations de contact</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-envelope text-blue-600 mb-4 text-3xl"></i>
+                        <p class="font-semibold text-lg">Email professionnel</p>
+                        <p class="text-gray-600">larevuedesrestaurants@gmail.com</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-globe text-blue-600 mb-4 text-3xl"></i>
+                        <p class="font-semibold text-lg">Site web</p>
+                        <a href="https://larevuedesrestaurants.com" target="_blank" class="text-blue-600 hover:underline">larevuedesrestaurants.com</a>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fas fa-map-marker-alt text-blue-600 mb-4 text-3xl"></i>
+                        <p class="font-semibold text-lg">Localisation</p>
+                        <p class="text-gray-600">Paris, France</p>
+                    </div>
+                </div>
+                
+                <div class="mt-10 text-center">
+                    <h4 class="font-bold mb-6 text-xl">Suivez-nous sur nos réseaux</h4>
+                    <div class="flex justify-center space-x-4">
+                        <a href="https://www.instagram.com/larevuedesrestaurants" target="_blank" class="social-icon instagram-bg">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="social-icon tiktok-bg">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/la-revue-des-restaurants" target="_blank" class="social-icon linkedin-bg">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://x.com/LaRevueRestaurants" target="_blank" class="social-icon x-bg">
+                            <img src="https://logos-world.net/wp-content/uploads/2023/08/X-Logo.png" alt="X" class="x-logo">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Formulaire de contact qui prend toute la largeur -->
+            <div class="bg-white border-2 border-gray-200 rounded-lg p-8">
+                <h3 class="text-3xl font-bold mb-8 text-center">Formulaire de contact</h3>
+                <form id="contactForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="form-group">
+                            <label class="form-label">Nom complet *</label>
+                            <input type="text" name="nom" class="form-input" placeholder="Votre nom complet" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email professionnel *</label>
+                            <input type="email" name="email" class="form-input" placeholder="votre@email.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="form-group">
+                            <label class="form-label">Restaurant/Entreprise *</label>
+                            <input type="text" name="entreprise" class="form-input" placeholder="Nom de votre établissement" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Budget approximatif</label>
+                            <select name="budget" class="form-input">
+                                <option value="">Sélectionnez votre budget</option>
+                                <option value="500-1000€">500 - 1000€</option>
+                                <option value="1000-2000€">1000 - 2000€</option>
+                                <option value="2000-5000€">2000 - 5000€</option>
+                                <option value="5000€+">5000€+</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Votre projet *</label>
+                        <textarea name="message" class="form-input" rows="6" placeholder="Décrivez votre projet, vos objectifs et vos besoins culinaires..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary w-full text-xl py-4">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popup de confirmation -->
+    <div id="successPopup" class="success-popup">
+        <div class="success-content">
+            <i class="fas fa-check-circle text-green-500 text-6xl mb-6"></i>
+            <h3 class="text-3xl font-bold text-gray-900 mb-4">Message envoyé avec succès !</h3>
+            <p class="text-gray-600 mb-8 large-text">Merci pour votre message ! Nous avons bien reçu votre demande de collaboration et nous vous recontacterons très prochainement pour discuter de votre projet gastronomique.</p>
+            
+            <div class="space-y-4">
+                <a href="#" class="btn-primary block">Retourner au Media Kit</a>
+                <a href="https://larevuedesrestaurants.com/" class="btn-primary block" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">Découvrir notre site web</a>
+            </div>
+            
+            <p class="text-sm text-gray-500 mt-6">L'équipe La Revue des Restaurants</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <img src="https://larevuedesrestaurants.com/wp-content/uploads/2024/11/lrdr-la-revuedesrestaurants.png" alt="La Revue des Restaurants" class="h-20 mx-auto mb-6">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">La Revue des Restaurants</h3>
+                <p class="text-gray-600 mb-8 large-text">Premier média gastronomique de luxe en France depuis 2012</p>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://www.instagram.com/larevuedesrestaurants" target="_blank" class="social-icon instagram-bg">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@larevuedesrestaurants" target="_blank" class="social-icon tiktok-bg">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/la-revue-des-restaurants" target="_blank" class="social-icon linkedin-bg">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://x.com/LaRevueRestaurants" target="_blank" class="social-icon x-bg">
+                        <img src="https://logos-world.net/wp-content/uploads/2023/08/X-Logo.png" alt="X" class="x-logo">
+                    </a>
+                </div>
+                
+                <p class="text-gray-500 text-lg">© 2025 La Revue des Restaurants. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Compteurs animés avec animation plus lente
+    function animateCounters() {
+        const counters = document.querySelectorAll('.counter');
+        
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-target'));
+            const duration = 4000;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                counter.textContent = Math.floor(current).toLocaleString();
+            }, 16);
+        });
+    }
+
+    // Intersection Observer pour déclencher les animations
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+
+    const statsSection = document.querySelector('#audience');
+    if (statsSection) {
+        observer.observe(statsSection);
+    }
+
+    // Smooth scrolling pour les liens d'ancrage
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Gestion du formulaire avec popup de confirmation
+    document.getElementById('contactForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const formData = new FormData(this);
+        
+        try {
+            const response = await fetch('https://formsubmit.co/larevuedesrestaurants@gmail.com', {
+                method: 'POST',
+                headers: {
+                    'Accept': 'application/json'
+                },
+                body: new FormData(this)
+            });
+            
+            if (response.ok) {
+                // Afficher la popup de confirmation
+                document.getElementById('successPopup').style.display = 'flex';
+                // Reset le formulaire
+                this.reset();
+            } else {
+                throw new Error('Erreur d\'envoi');
+            }
+        } catch (error) {
+            alert('Erreur lors de l\'envoi du message. Veuillez réessayer ou nous contacter directement à larevuedesrestaurants@gmail.com');
+        }
+    });
+
+    // Configuration FormSubmit directe
+    const form = document.getElementById('contactForm');
+    form.action = 'https://formsubmit.co/larevuedesrestaurants@gmail.com';
+    form.method = 'POST';
+    
+    // Ajout des champs cachés
+    const hiddenFields = [
+        { name: '_subject', value: 'Nouveau message depuis le Media Kit - La Revue des Restaurants' },
+        { name: '_captcha', value: 'false' },
+        { name: '_template', value: 'table' }
+    ];
+    
+    hiddenFields.forEach(field => {
+        const input = document.createElement('input');
+        input.type = 'hidden';
+        input.name = field.name;
+        input.value = field.value;
+        form.appendChild(input);
+    });
+</script>
+</body>
+</html>
